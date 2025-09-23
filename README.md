@@ -1,4 +1,11 @@
-## Hi there 👋
+Hi there 👋 
+My name is Nelius waiyego, I live
+in Ruiru bypass.Im currently learning programming.As Im gaining the new skill  i hope to collaborate with anything that comes up.Ask me about I will be some useful to you.
+Anyone who wants to know more.Here is the number 0701037824
+     or through my email neliuswaiyego59@gmail.com 
+     
+Madam Nelius
+😆
 
 <!--
 **N251f/N251f** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
